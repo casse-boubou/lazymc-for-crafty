@@ -21,7 +21,7 @@ services:
 
   lazymc_crafty4:
     container_name: lazymc_crafty4
-    image: ghcr.io/casse-boubou/lazymc-for-crafty:v1.0.4@sha256:2d325008c4be8dc3c5d40ca700b81bb25bf30b1d2c6bbc33352eb83fd9c8efc6
+    image: ghcr.io/casse-boubou/lazymc-for-crafty:v1.0.5@sha256:21bd219cbef1a2af542f742e1e91090bdeae60f2432db9380813dbdd9f99ddd9
     environment:
       - CRAFTY_IP=crafty                        # name of crafty container in network
       - CRAFTY_PORT=8443                        # port of crafty container in network
